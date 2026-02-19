@@ -1,0 +1,96 @@
+/* Question.module.css */
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: 'Arial', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.postBtn {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.postBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Questions list styling */
+.questionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Individual question card */
+.questionCard {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 1rem;
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.questionCard:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border-color: #2575fc;
+}
+
+/* Question title */
+.questionCard h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.4rem;
+  color: #2575fc;
+}
+
+/* Question description */
+.questionCard p {
+  margin: 0.3rem 0;
+  color: #555;
+}
+
+/* Tag styling */
+.questionCard strong {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  padding: 0.2rem 0.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+/* Loading text */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #2575fc;
+  margin-top: 2rem;
+  font-weight: bold;
+  animation: pulse 1.5s infinite;
+}
+
+/* Pulse animation for loading */
+@keyframes pulse {
+  0% { opacity: 0.3; }
+  50% { opacity: 1; }
+  100% { opacity: 0.3; }
+}

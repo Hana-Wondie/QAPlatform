@@ -1,0 +1,88 @@
+/* Container with fade-in animation */
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Page title */
+h1 {
+  text-align: center;
+  color: #4f46e5;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* Form layout */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Inputs and textarea */
+input, textarea {
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.03);
+}
+
+/* Focus effect */
+input:focus, textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 8px rgba(79, 70, 229, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Textarea size */
+textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* Submit button */
+button {
+  padding: 14px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #4f46e5, #9333ea, #ec4899);
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+/* Hover animation for button */
+button:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Disabled button */
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Fade-in animation keyframes */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
